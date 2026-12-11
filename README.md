@@ -32,3 +32,12 @@ deterministic: run it twice and the output is byte-identical.
 
 Original entry by galih90 for the make.fun "Funniest Error Message for
 Real Life Wins" bounty.
+
+## Why it works
+
+- It borrows a format everyone recognises from computers — a numbered
+  error code — and applies it to an ordinary kitchen failure instead.
+- The scene stays concrete and visual: a lit fridge, an empty shelf,
+  a carton with an expiry date, so the reader pictures it instantly.
+- The twist lands last and stays deadpan: breakfast files a formal
+  complaint, turning a small daily annoyance into a tiny bureaucracy.
